@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Арт Пространство</string>
+    <string name="artspace_title">Семейная галерея</string>
+    <string name="label_title">Название</string>
+    <string name="label_artist">Автор / владелец</string>
+    <string name="label_year">Год</string>
+    <string name="btn_previous">Предыдущий</string>
+    <string name="btn_next">Следующий</string>
+    <string name="btn_previous_a11y">Показать предыдущий экспонат в коллекции</string>
+    <string name="btn_next_a11y">Показать следующий экспонат в коллекции</string>
+    <string name="counter_format">%1$d из %2$d</string>
+    <string name="art_1_title">Весенняя прогулка</string>
+    <string name="art_1_artist">Батырев Игнатий (альбом)</string>
+    <string name="art_1_year">2024</string>
+    <string name="art_1_desc">Заглушка под своё фото. Можно заменить drawable на свой JPEG/WebP, если есть права на использование.</string>
+    <string name="art_2_title">Вечерний город</string>
+    <string name="art_2_artist">Семейный архив Батыревых</string>
+    <string name="art_2_year">2023</string>
+    <string name="art_2_desc">Второй экспонат списка; индекс сохраняется при повороте экрана.</string>
+    <string name="art_3_title">Рабочий стол</string>
+    <string name="art_3_artist">Группа Б23-191-3</string>
+    <string name="art_3_year">2025</string>
+    <string name="art_3_desc">Лабораторная Art Space: Compose, rememberSaveable, кнопки с enabled.</string>
+    <string name="art_4_title">Поездка на выходные</string>
+    <string name="art_4_artist">Батырев Игнатий</string>
+    <string name="art_4_year">2022</string>
+    <string name="art_4_desc">Четвёртый элемент коллекции (минимум пять экспонатов по заданию).</string>
+    <string name="art_5_title">Выпускные воспоминания</string>
+    <string name="art_5_artist">Семейная коллекция</string>
+    <string name="art_5_year">2026</string>
+    <string name="art_5_desc">Последний кадр: кнопка «Следующий» отключена, «Предыдущий» активна.</string>
+</resources>
